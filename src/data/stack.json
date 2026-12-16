@@ -100,6 +100,13 @@
       "name": "Articles",
       "items": [
         {
+          "name": "Agentic Systems Are the Future of Brands",
+          "url": "agentic.littleplains.com",
+          "description": "Little Plains on how designers, marketers, and AI agents can share a brand system",
+          "favicon": "https://www.google.com/s2/favicons?domain=agentic.littleplains.com&sz=64",
+          "added": "2026-12-16"
+        },
+        {
           "name": "Brand as infrastructure",
           "url": "x.com",
           "href": "x.com/PaulJun_/status/2122714711095468195",
@@ -182,6 +189,14 @@
           "href": "vercel.com/blog/how-we-built-the-v0-ios-app",
           "description": "Vercel engineering blog",
           "favicon": "https://www.google.com/s2/favicons?domain=vercel.com&sz=64"
+        },
+        {
+          "name": "Intelligent brand systems",
+          "url": "youtube.com",
+          "href": "youtube.com/watch?v=Rk9ecyg9ujc&t=20s",
+          "description": "Ramp, Harvey, and Little Plains on how they built their brand systems, hosted by FLORA",
+          "favicon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=64",
+          "added": "2026-12-15"
         },
         {
           "name": "Jack Clark on AI",
@@ -1899,6 +1914,25 @@
           "author": "J.R.R. Tolkien",
           "url": "goodreads.com/book/show/5907.The_Hobbit",
           "bgColor": "#2E5E3E"
+        }
+      ]
+    },
+    {
+      "name": "Recruiting",
+      "items": [
+        {
+          "name": "hirehire.me",
+          "url": "hirehire.me",
+          "description": "Product, design, and engineering leaders who recruit for roles they’ve held",
+          "favicon": "https://www.google.com/s2/favicons?domain=hirehire.me&sz=64",
+          "added": "2026-12-16"
+        },
+        {
+          "name": "Offsite",
+          "url": "www.off.site",
+          "description": "Recruiting and community for designers and creatives",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.off.site&sz=64",
+          "added": "2026-12-16"
         }
       ]
     },

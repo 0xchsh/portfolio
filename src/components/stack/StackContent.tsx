@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef, useCallback } from 'react';
-import { ArrowUpRight, PaintBrush, Desktop, Atom, Palette, List, SquaresFour, AppWindow, Sparkle, Article, Globe, Wrench, GraduationCap, Play, Pause, MusicNote, Robot, TextAa, Plugs, BookOpen, Book, FrameCorners, Buildings, Tag, FilmStrip } from '@phosphor-icons/react';
+import { ArrowUpRight, PaintBrush, Desktop, Atom, Palette, List, SquaresFour, AppWindow, Sparkle, Article, Globe, Wrench, GraduationCap, Play, Pause, MusicNote, Robot, TextAa, Plugs, BookOpen, Book, FrameCorners, Buildings, Tag, FilmStrip, UsersThree } from '@phosphor-icons/react';
 import { cn } from '@/lib/utils';
 import { FadeIn } from '@/components/shared/FadeIn';
 import { usePlayer, extractYouTubeId } from '@/components/shared/MiniPlayer';
@@ -101,6 +101,7 @@ const categoryIcons: Record<string, React.ElementType> = {
   APIs: Plugs,
   Directories: BookOpen,
   Books: Book,
+  Recruiting: UsersThree,
   Resources: BookOpen,
 };
 
@@ -490,7 +491,7 @@ export function StackContent() {
                 if (isCurrent) {
                   togglePlay();
                 } else if (ytVideoId) {
-                  play(ytVideoId, item.name);
+                  play(itemKey(item), item.name);
                 }
               } : undefined;
               return (
@@ -549,7 +550,7 @@ export function StackContent() {
                 if (gridIsCurrent) {
                   togglePlay();
                 } else if (gridYtVideoId) {
-                  play(gridYtVideoId, item.name);
+                  play(itemKey(item), item.name);
                 }
               } : undefined;
               return (

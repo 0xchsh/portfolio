@@ -4,15 +4,16 @@ import { createContext, useContext, useState, useCallback, useRef, type ReactNod
 import { X, YoutubeLogo, Pause, Play, SpeakerHigh, SpeakerSlash } from '@phosphor-icons/react';
 import { cn } from '@/lib/utils';
 
-type PlayerState = {
+type Video = {
   videoId: string;
   title: string;
-} | null;
+  startSeconds: number;
+};
 
 type PlayerContextType = {
-  current: PlayerState;
+  current: Video | null;
   playing: boolean;
-  play: (videoId: string, title: string) => void;
+  play: (url: string, title: string) => void;
   togglePlay: () => void;
   close: () => void;
 };
@@ -35,12 +36,15 @@ export function extractYouTubeId(url: string): string | null {
 }
 
 export function PlayerProvider({ children }: { children: ReactNode }) {
-  const [current, setCurrent] = useState<PlayerState>(null);
+  const [current, setCurrent] = useState<Video | null>(null);
   const [playing, setPlaying] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
 
-  const play = useCallback((videoId: string, title: string) => {
-    setCurrent({ videoId, title });
+  const play = useCallback((url: string, title: string) => {
+    const videoId = extractYouTubeId(url);
+    if (!videoId) return;
+    const timestamp = url.match(/[?&]t=(\d+)s?(?:&|$)/);
+    setCurrent({ videoId, title, startSeconds: Number(timestamp?.[1] ?? 0) });
     setPlaying(true);
   }, []);
 
@@ -58,7 +62,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   return (
     <PlayerContext.Provider value={{ current, playing, play, togglePlay, close }}>
       {children}
-      {current && <MiniPlayer videoId={current.videoId} title={current.title} onClose={close} iframeRef={iframeRef} playing={playing} togglePlay={togglePlay} />}
+      {current && <MiniPlayer {...current} onClose={close} iframeRef={iframeRef} playing={playing} togglePlay={togglePlay} />}
     </PlayerContext.Provider>
   );
 }
@@ -71,7 +75,7 @@ function postCommand(iframe: HTMLIFrameElement | null, func: string, args?: unkn
   );
 }
 
-function MiniPlayer({ videoId, title, onClose, iframeRef, playing, togglePlay }: { videoId: string; title: string; onClose: () => void; iframeRef: React.RefObject<HTMLIFrameElement | null>; playing: boolean; togglePlay: () => void }) {
+function MiniPlayer({ videoId, title, startSeconds, onClose, iframeRef, playing, togglePlay }: Video & { onClose: () => void; iframeRef: React.RefObject<HTMLIFrameElement | null>; playing: boolean; togglePlay: () => void }) {
   const [hovered, setHovered] = useState(false);
   const [muted, setMuted] = useState(false);
 
@@ -89,7 +93,7 @@ function MiniPlayer({ videoId, title, onClose, iframeRef, playing, togglePlay }:
     >
       <iframe
         ref={iframeRef}
-        src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&enablejsapi=1&controls=0&showinfo=0&modestbranding=1&iv_load_policy=3`}
+        src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&enablejsapi=1&controls=0&showinfo=0&modestbranding=1&iv_load_policy=3${startSeconds ? `&start=${startSeconds}` : ''}`}
         allow="autoplay; encrypted-media"
         allowFullScreen
         className="w-full h-full pointer-events-none"
@@ -127,7 +131,7 @@ function MiniPlayer({ videoId, title, onClose, iframeRef, playing, togglePlay }:
             )}
           </button>
           <a
-            href={`https://www.youtube.com/watch?v=${videoId}`}
+            href={`https://www.youtube.com/watch?v=${videoId}${startSeconds ? `&t=${startSeconds}s` : ''}`}
             target="_blank"
             rel="noopener noreferrer"
             className="p-1.5 rounded-md bg-white/20 hover:bg-white/30 transition-colors"
