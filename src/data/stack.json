@@ -116,6 +116,14 @@
           "added": "2026-11-19"
         },
         {
+          "name": "Brand World Models: The Next Generation of Agentic Systems",
+          "url": "brandworld.littleplains.com",
+          "href": "brandworld.littleplains.com/#creative-tools-connect-to-your-brand-system",
+          "description": "Little Plains on context-aware brand systems and creative tools",
+          "favicon": "https://www.google.com/s2/favicons?domain=brandworld.littleplains.com&sz=64",
+          "added": "2026-12-15"
+        },
+        {
           "name": "Casino on Mars",
           "url": "paradigm.xyz",
           "href": "paradigm.xyz/2023/09/casino-on-mars",
@@ -242,6 +250,14 @@
           "favicon": "https://www.google.com/s2/favicons?domain=danromero.org&sz=64"
         },
         {
+          "name": "Ramp Creative",
+          "url": "reallygood.work",
+          "href": "reallygood.work/work/ramp-creative/",
+          "description": "Drew Minns on scaling Ramp's brand beyond the creative team",
+          "favicon": "https://www.google.com/s2/favicons?domain=reallygood.work&sz=64",
+          "added": "2026-11-28"
+        },
+        {
           "name": "Shape of AI",
           "url": "shapeof.ai",
           "description": "AI interface patterns",
@@ -268,32 +284,6 @@
           "href": "vercel.com/blog/teaching-agents-product-design-at-vercel",
           "description": "Vercel on teaching agents design",
           "favicon": "https://www.google.com/s2/favicons?domain=vercel.com&sz=64"
-        }
-      ]
-    },
-    {
-      "name": "Brand",
-      "items": [
-        {
-          "name": "6TM Magazine",
-          "url": "shop.6tm-magazine.com",
-          "description": "Fonts, graphics, and design resources",
-          "favicon": "https://www.google.com/s2/favicons?domain=shop.6tm-magazine.com&sz=64",
-          "added": "2026-10-26"
-        },
-        {
-          "name": "Design Syndrome",
-          "url": "designsyndrome.com",
-          "description": "Graphic design assets, textures, and mockups",
-          "favicon": "https://www.google.com/s2/favicons?domain=designsyndrome.com&sz=64",
-          "added": "2026-10-26"
-        },
-        {
-          "name": "Fox Rockett Studio",
-          "url": "foxrockettstudio.com",
-          "description": "Vectors, textures, fonts, and design templates",
-          "favicon": "https://www.google.com/s2/favicons?domain=foxrockettstudio.com&sz=64",
-          "added": "2026-10-26"
         },
         {
           "name": "The Michelin star brand vending machine",
@@ -304,13 +294,6 @@
           "added": "2026-11-23"
         },
         {
-          "name": "playgrnd",
-          "url": "www.playgrnd.tools",
-          "description": "Browser-based generative design tools",
-          "favicon": "https://www.google.com/s2/favicons?domain=playgrnd.tools&sz=64",
-          "added": "2026-10-07"
-        },
-        {
           "name": "Quartr Edge",
           "url": "quartr.com",
           "href": "quartr.com/edge",
@@ -319,17 +302,47 @@
           "added": "2026-08-08"
         },
         {
-          "name": "UX Pilot Labs",
-          "url": "uxpilot.ai",
-          "href": "uxpilot.ai/labs",
-          "description": "Free tools for gradients, patterns, and visual effects",
-          "favicon": "https://www.google.com/s2/favicons?domain=uxpilot.ai&sz=64",
-          "added": "2026-10-07"
+          "name": "Agentation",
+          "url": "benji.org",
+          "href": "benji.org/agentation",
+          "description": "Benji on agentation",
+          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64"
+        },
+        {
+          "name": "Family Values",
+          "url": "benji.org",
+          "href": "benji.org/family-values",
+          "description": "Benji on family values",
+          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64"
+        },
+        {
+          "name": "Tech Stack",
+          "url": "visitors.now",
+          "href": "visitors.now/blog/tech-stack",
+          "description": "Visitors tech stack breakdown",
+          "favicon": "https://www.google.com/s2/favicons?domain=visitors.now&sz=64"
         }
       ]
     },
     {
-      "name": "Components",
+      "name": "Branding",
+      "items": [
+        {
+          "name": "Logobook",
+          "url": "logobook.com",
+          "description": "Logo design inspiration",
+          "favicon": "https://www.google.com/s2/favicons?domain=logobook.com&sz=64"
+        },
+        {
+          "name": "Rebrand Gallery",
+          "url": "rebrand.gallery",
+          "description": "Curated rebrand showcases",
+          "favicon": "https://www.google.com/s2/favicons?domain=rebrand.gallery&sz=64"
+        }
+      ]
+    },
+    {
+      "name": "Code & Components",
       "items": [
         {
           "name": "Aceternity UI",
@@ -514,13 +527,6 @@
           "added": "2026-08-08"
         },
         {
-          "name": "Procedural Sounds",
-          "url": "procedural-sounds.vercel.app",
-          "description": "Generate and export procedural interface sounds",
-          "favicon": "https://www.google.com/s2/favicons?domain=procedural-sounds.vercel.app&sz=64",
-          "added": "2026-08-16"
-        },
-        {
           "name": "React Bits",
           "url": "reactbits.dev",
           "description": "Animated UI components",
@@ -544,13 +550,6 @@
           "url": "shaders.com",
           "description": "Shader components",
           "favicon": "https://www.google.com/s2/favicons?domain=shaders.com&sz=64"
-        },
-        {
-          "name": "Shoogle",
-          "url": "shoogle.dev",
-          "description": "Search engine for shadcn registries",
-          "favicon": "https://www.google.com/s2/favicons?domain=shoogle.dev&sz=64",
-          "added": "2026-08-28"
         },
         {
           "name": "Sonner",
@@ -611,11 +610,18 @@
           "description": "WebGPU shaders and compute pipeline demos",
           "favicon": "https://www.google.com/s2/favicons?domain=vgpu.sh&sz=64",
           "added": "2026-08-28"
+        },
+        {
+          "name": "Liveline",
+          "url": "benji.org",
+          "href": "benji.org/liveline",
+          "description": "Real-time animated line charts for React",
+          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64"
         }
       ]
     },
     {
-      "name": "Courses",
+      "name": "Learning",
       "items": [
         {
           "name": "Animations.dev",
@@ -666,6 +672,31 @@
           "url": "userinterface.wiki",
           "description": "UI design knowledge base",
           "favicon": "https://www.google.com/s2/favicons?domain=userinterface.wiki&sz=64"
+        },
+        {
+          "name": "How to Articulate",
+          "url": "index.how",
+          "href": "index.how/to/articulate",
+          "description": "Guide to articulating design",
+          "favicon": "https://www.google.com/s2/favicons?domain=index.how&sz=64"
+        },
+        {
+          "name": "Name That UI",
+          "url": "namethatui.com",
+          "description": "UI element naming quiz",
+          "favicon": "https://www.google.com/s2/favicons?domain=namethatui.com&sz=64"
+        },
+        {
+          "name": "Haptics",
+          "url": "haptics.lochie.me",
+          "description": "Haptic feedback patterns",
+          "favicon": "https://www.google.com/s2/favicons?domain=haptics.lochie.me&sz=64"
+        },
+        {
+          "name": "Algebrica",
+          "url": "algebrica.org",
+          "description": "Mathematical knowledge base",
+          "favicon": "https://www.google.com/s2/favicons?domain=algebrica.org&sz=64"
         }
       ]
     },
@@ -705,7 +736,7 @@
       ]
     },
     {
-      "name": "Design Skills",
+      "name": "Agent Skills",
       "items": [
         {
           "name": "Agentation",
@@ -734,47 +765,16 @@
           "added": "2026-10-21"
         },
         {
-          "name": "Haptics",
-          "url": "haptics.lochie.me",
-          "description": "Haptic feedback patterns",
-          "favicon": "https://www.google.com/s2/favicons?domain=haptics.lochie.me&sz=64"
-        },
-        {
-          "name": "How to Articulate",
-          "url": "index.how",
-          "href": "index.how/to/articulate",
-          "description": "Guide to articulating design",
-          "favicon": "https://www.google.com/s2/favicons?domain=index.how&sz=64"
-        },
-        {
           "name": "Impeccable",
           "url": "impeccable.style",
           "description": "Design quality tool",
           "favicon": "https://www.google.com/s2/favicons?domain=impeccable.style&sz=64"
         },
         {
-          "name": "Mesurer",
-          "url": "mesurer.ibelick.com",
-          "description": "Measurement tool",
-          "favicon": "https://www.google.com/s2/favicons?domain=ibelick.com&sz=64"
-        },
-        {
-          "name": "Name That UI",
-          "url": "namethatui.com",
-          "description": "UI element naming quiz",
-          "favicon": "https://www.google.com/s2/favicons?domain=namethatui.com&sz=64"
-        },
-        {
           "name": "Rams",
           "url": "rams.ai",
           "description": "Design review AI",
           "favicon": "https://www.google.com/s2/favicons?domain=rams.ai&sz=64"
-        },
-        {
-          "name": "Transitions",
-          "url": "transitions.dev",
-          "description": "UI transition patterns",
-          "favicon": "https://www.google.com/s2/favicons?domain=transitions.dev&sz=64"
         },
         {
           "name": "UI Skills",
@@ -794,6 +794,14 @@
           "href": "github.com/vercel-labs/web-interface-guidelines",
           "description": "Vercel web interface guidelines",
           "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+        },
+        {
+          "name": "Stageshow",
+          "url": "benji.org",
+          "href": "benji.org/stageshow",
+          "description": "Agent skill for faux product UI by Benji Taylor",
+          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64",
+          "added": "2026-11-22"
         }
       ]
     },
@@ -984,14 +992,6 @@
           "favicon": "https://www.google.com/s2/favicons?domain=remotion.dev&sz=64"
         },
         {
-          "name": "Stageshow",
-          "url": "benji.org",
-          "href": "benji.org/stageshow",
-          "description": "Agent skill for faux product UI by Benji Taylor",
-          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64",
-          "added": "2026-11-22"
-        },
-        {
           "name": "Shader Lab",
           "url": "eng.basement.studio",
           "href": "eng.basement.studio/tools/shader-lab",
@@ -1009,6 +1009,27 @@
           "url": "unicorn.studio",
           "description": "WebGL design tool",
           "favicon": "https://www.google.com/s2/favicons?domain=unicorn.studio&sz=64"
+        },
+        {
+          "name": "Procedural Sounds",
+          "url": "procedural-sounds.vercel.app",
+          "description": "Generate and export procedural interface sounds",
+          "favicon": "https://www.google.com/s2/favicons?domain=procedural-sounds.vercel.app&sz=64",
+          "added": "2026-08-16"
+        },
+        {
+          "name": "UX Pilot Labs",
+          "url": "uxpilot.ai",
+          "href": "uxpilot.ai/labs",
+          "description": "Free tools for gradients, patterns, and visual effects",
+          "favicon": "https://www.google.com/s2/favicons?domain=uxpilot.ai&sz=64",
+          "added": "2026-10-07"
+        },
+        {
+          "name": "Mesurer",
+          "url": "mesurer.ibelick.com",
+          "description": "Measurement tool",
+          "favicon": "https://www.google.com/s2/favicons?domain=ibelick.com&sz=64"
         }
       ]
     },
@@ -1086,6 +1107,13 @@
           "added": "2026-09-29"
         },
         {
+          "name": "Posts Design",
+          "url": "posts.design",
+          "description": "Social media post, header, and OG image inspiration",
+          "favicon": "https://www.google.com/s2/favicons?domain=posts.design&sz=64",
+          "added": "2026-11-27"
+        },
+        {
           "name": "Product Hunt",
           "url": "producthunt.com",
           "description": "New product launches",
@@ -1133,6 +1161,13 @@
           "url": "workspaces.xyz",
           "description": "Curated workspace setups",
           "favicon": "https://www.google.com/s2/favicons?domain=workspaces.xyz&sz=64"
+        },
+        {
+          "name": "Shoogle",
+          "url": "shoogle.dev",
+          "description": "Search engine for shadcn registries",
+          "favicon": "https://www.google.com/s2/favicons?domain=shoogle.dev&sz=64",
+          "added": "2026-08-28"
         }
       ]
     },
@@ -1587,6 +1622,13 @@
           "favicon": "https://www.google.com/s2/favicons?domain=detail.design&sz=64"
         },
         {
+          "name": "East Asian Graphics Archive",
+          "url": "eastasiangraphicsarchive.com",
+          "description": "Archive of East Asian posters, packaging, and graphic design",
+          "favicon": "https://www.google.com/s2/favicons?domain=eastasiangraphicsarchive.com&sz=64",
+          "added": "2026-12-02"
+        },
+        {
           "name": "Footer Design",
           "url": "footer.design",
           "description": "Curated footer designs",
@@ -1603,12 +1645,6 @@
           "url": "interfaceingame.com",
           "description": "Game UI design inspiration",
           "favicon": "https://www.google.com/s2/favicons?domain=interfaceingame.com&sz=64"
-        },
-        {
-          "name": "Logobook",
-          "url": "logobook.com",
-          "description": "Logo design inspiration",
-          "favicon": "https://www.google.com/s2/favicons?domain=logobook.com&sz=64"
         },
         {
           "name": "Minimal Gallery Tools",
@@ -1651,12 +1687,6 @@
           "favicon": "https://www.google.com/s2/favicons?domain=origamiarchive.com&sz=64"
         },
         {
-          "name": "Rebrand Gallery",
-          "url": "rebrand.gallery",
-          "description": "Curated rebrand showcases",
-          "favicon": "https://www.google.com/s2/favicons?domain=rebrand.gallery&sz=64"
-        },
-        {
           "name": "Spotted in Prod",
           "url": "spottedinprod.com",
           "description": "Real-world UI screenshots",
@@ -1673,6 +1703,13 @@
     {
       "name": "Motion",
       "items": [
+        {
+          "name": "Easings",
+          "url": "easings.net",
+          "description": "Easing function cheat sheet with animation previews",
+          "favicon": "https://www.google.com/s2/favicons?domain=easings.net&sz=64",
+          "added": "2026-12-14"
+        },
         {
           "name": "Emil Widlund on X",
           "url": "x.com",
@@ -1795,7 +1832,7 @@
       ]
     },
     {
-      "name": "Read",
+      "name": "Books",
       "items": [
         {
           "title": "1975 NASA Graphics Standards Manual",
@@ -1874,6 +1911,48 @@
           "description": "Design resources",
           "favicon": "https://www.google.com/s2/favicons?domain=designeer.xyz&sz=64",
           "added": "2026-09-24"
+        },
+        {
+          "name": "Icônes",
+          "url": "icones.js.org",
+          "description": "Search and browse open source icon sets",
+          "favicon": "https://www.google.com/s2/favicons?domain=icones.js.org&sz=64",
+          "added": "2026-12-14"
+        },
+        {
+          "name": "6TM Magazine",
+          "url": "shop.6tm-magazine.com",
+          "description": "Fonts, graphics, and design resources",
+          "favicon": "https://www.google.com/s2/favicons?domain=shop.6tm-magazine.com&sz=64",
+          "added": "2026-10-26"
+        },
+        {
+          "name": "Design Syndrome",
+          "url": "designsyndrome.com",
+          "description": "Graphic design assets, textures, and mockups",
+          "favicon": "https://www.google.com/s2/favicons?domain=designsyndrome.com&sz=64",
+          "added": "2026-10-26"
+        },
+        {
+          "name": "Fox Rockett Studio",
+          "url": "foxrockettstudio.com",
+          "description": "Vectors, textures, fonts, and design templates",
+          "favicon": "https://www.google.com/s2/favicons?domain=foxrockettstudio.com&sz=64",
+          "added": "2026-10-26"
+        },
+        {
+          "name": "iso-glow",
+          "url": "isoglow.dev",
+          "description": "Interactive isometric line drawings with glow lighting",
+          "favicon": "https://www.google.com/s2/favicons?domain=isoglow.dev&sz=64",
+          "added": "2026-10-07"
+        },
+        {
+          "name": "Illos",
+          "url": "illos.dev",
+          "description": "Animated SVG illustrations and agent skills by Naved Alam",
+          "favicon": "https://www.google.com/s2/favicons?domain=illos.dev&sz=64",
+          "added": "2026-11-22"
         }
       ]
     },
@@ -1957,63 +2036,6 @@
           "url": "writer.computer",
           "description": "Minimal writing app",
           "favicon": "https://www.google.com/s2/favicons?domain=writer.computer&sz=64"
-        }
-      ]
-    },
-    {
-      "name": "Specs",
-      "items": [
-        {
-          "name": "Agentation",
-          "url": "benji.org",
-          "href": "benji.org/agentation",
-          "description": "Benji on agentation",
-          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64"
-        },
-        {
-          "name": "Algebrica",
-          "url": "algebrica.org",
-          "description": "Algebrica spec",
-          "favicon": "https://www.google.com/s2/favicons?domain=algebrica.org&sz=64"
-        },
-        {
-          "name": "Family Values",
-          "url": "benji.org",
-          "href": "benji.org/family-values",
-          "description": "Benji on family values",
-          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64"
-        },
-        {
-          "name": "Interfaces.dev",
-          "url": "interfaces.dev",
-          "description": "Interface design specs",
-          "favicon": "https://www.google.com/s2/favicons?domain=interfaces.dev&sz=64"
-        },
-        {
-          "name": "Liveline",
-          "url": "benji.org",
-          "href": "benji.org/liveline",
-          "description": "Benji on liveline",
-          "favicon": "https://www.google.com/s2/favicons?domain=benji.org&sz=64"
-        },
-        {
-          "name": "Making Software",
-          "url": "makingsoftware.com",
-          "description": "Essays on building software",
-          "favicon": "https://www.google.com/s2/favicons?domain=makingsoftware.com&sz=64"
-        },
-        {
-          "name": "SVG Guide",
-          "url": "svg.guide",
-          "description": "Guide to working with SVG",
-          "favicon": "https://www.google.com/s2/favicons?domain=svg.guide&sz=64"
-        },
-        {
-          "name": "Tech Stack",
-          "url": "visitors.now",
-          "href": "visitors.now/blog/tech-stack",
-          "description": "Visitors tech stack breakdown",
-          "favicon": "https://www.google.com/s2/favicons?domain=visitors.now&sz=64"
         }
       ]
     },
@@ -2107,21 +2129,29 @@
       ]
     },
     {
-      "name": "Vectors",
+      "name": "Videos",
       "items": [
         {
-          "name": "iso-glow",
-          "url": "isoglow.dev",
-          "description": "Interactive isometric line drawings with glow lighting",
-          "favicon": "https://www.google.com/s2/favicons?domain=isoglow.dev&sz=64",
-          "added": "2026-10-07"
+          "name": "Lowkey",
+          "url": "lowkey.so",
+          "description": "Curated product launch videos",
+          "favicon": "https://www.google.com/s2/favicons?domain=lowkey.so&sz=64",
+          "added": "2026-12-14"
         },
         {
-          "name": "Illos",
-          "url": "illos.dev",
-          "description": "Animated SVG illustrations and agent skills by Naved Alam",
-          "favicon": "https://www.google.com/s2/favicons?domain=illos.dev&sz=64",
-          "added": "2026-11-22"
+          "name": "Recent Launch Videos",
+          "url": "recent.design",
+          "href": "recent.design/launch-videos",
+          "description": "Product launch videos, trailers, and announcement films",
+          "favicon": "https://www.google.com/s2/favicons?domain=recent.design&sz=64",
+          "added": "2026-12-14"
+        },
+        {
+          "name": "What Ships",
+          "url": "whatships.com",
+          "description": "Curated startup launch videos and product demos",
+          "favicon": "https://www.google.com/s2/favicons?domain=whatships.com&sz=64",
+          "added": "2026-09-27"
         }
       ]
     },

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef, useCallback } from 'react';
-import { ArrowUpRight, PaintBrush, Desktop, Atom, Palette, List, SquaresFour, AppWindow, Sparkle, Article, Globe, Wrench, GraduationCap, Play, Pause, MusicNote, Robot, TextAa, Plugs, BookOpen, Book, FrameCorners, Buildings, ClipboardText, Tag, FilmStrip } from '@phosphor-icons/react';
+import { ArrowUpRight, PaintBrush, Desktop, Atom, Palette, List, SquaresFour, AppWindow, Sparkle, Article, Globe, Wrench, GraduationCap, Play, Pause, MusicNote, Robot, TextAa, Plugs, BookOpen, Book, FrameCorners, Buildings, Tag, FilmStrip } from '@phosphor-icons/react';
 import { cn } from '@/lib/utils';
 import { FadeIn } from '@/components/shared/FadeIn';
 import { usePlayer, extractYouTubeId } from '@/components/shared/MiniPlayer';
@@ -76,33 +76,32 @@ const categories = (stackData.categories as Category[])
   ) as Category[];
 
 function isBookCategory(cat: Category): cat is { name: string; items: Book[] } {
-  return cat.name === 'Read';
+  return cat.name === 'Books';
 }
 
 const categoryIcons: Record<string, React.ElementType> = {
   Agents: Robot,
-  Brand: Tag,
+  Branding: Tag,
   'Design Agencies': Buildings,
   'Design Tools': PaintBrush,
-  Components: Atom,
+  'Code & Components': Atom,
   'Design Systems': Palette,
   Inspiration: Sparkle,
   Mockups: FrameCorners,
   Motion: FilmStrip,
+  Videos: FilmStrip,
   Software: AppWindow,
   Hardware: Desktop,
   Articles: Article,
   'Fun Sites': Globe,
-  'Design Skills': Wrench,
-  Courses: GraduationCap,
+  'Agent Skills': Wrench,
+  Learning: GraduationCap,
   'On Repeat': MusicNote,
   Typography: TextAa,
   APIs: Plugs,
   Directories: BookOpen,
-  Read: Book,
+  Books: Book,
   Resources: BookOpen,
-  Specs: ClipboardText,
-  Vectors: FrameCorners,
 };
 
 const BOOK_NOISE_FILTER_ID = 'book-cover-noise';
